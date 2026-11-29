@@ -1,0 +1,5 @@
+quantidade,diasParaVencer,diasAlerta,estoqueMinimo,esperadoAbaixoMinimo
+80,5,30,50,true
+25,-2,15,20,true
+15,150,30,40,true
+90,200,30,50,false

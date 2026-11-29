@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: farmacyPLUS
+farmacia:
+  data:
+    dir: data
+  monitoramento:
+    intervalo-ms: 10000
