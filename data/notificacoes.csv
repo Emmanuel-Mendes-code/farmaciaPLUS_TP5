@@ -1,4 +1,0 @@
-id;destinatario;origem_tipo;origem_id;data_envio;status;mensagem
-1;Central e farmacyPLUS Filial Centro;ALERTA;1;2026-11-29T15:00:11.157638398;ENVIADA;Alerta #1 | farmacyPLUS Filial Centro | Dipirona 500mg (Lote LOTE-FC-01, Validade 2026-12-04) | Qtd Valida: 0/50 | VALIDADE_E_ESTOQUE_BAIXO | CRITICA | ABERTO
-2;Central e farmacyPLUS Filial Centro;ALERTA;2;2026-11-29T15:00:11.157817823;ENVIADA;Alerta #2 | farmacyPLUS Filial Centro | Amoxicilina 500mg (Lote LOTE-FC-02, Validade 2027-04-28) | Qtd Valida: 15/40 | ESTOQUE_MINIMO | ALTA | ABERTO
-3;Central e farmacyPLUS Filial Barra;ALERTA;3;2026-11-29T15:00:11.158182293;ENVIADA;Alerta #3 | farmacyPLUS Filial Barra | Insulina NPH (Lote LOTE-FB-02, Validade 2026-11-27) | Qtd Valida: 0/20 | VALIDADE_E_ESTOQUE_BAIXO | CRITICA | ABERTO

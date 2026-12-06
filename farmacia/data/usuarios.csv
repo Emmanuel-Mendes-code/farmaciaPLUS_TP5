@@ -1,4 +1,0 @@
-id;tipo;nome;email;senha;unidade_id
-1;CENTRAL;Roberto Almeida;central@farmacyplus.com.br;central123;1
-2;UNIDADE;Mariana Costa;filial.centro@farmacyplus.com.br;filial123;2
-3;UNIDADE;Lucas Ferreira;filial.barra@farmacyplus.com.br;filial123;3

@@ -1,6 +1,0 @@
-id;unidade_id;produto_id;estoque_minimo;dias_alerta_validade
-1;2;1;50;30
-2;2;2;40;30
-3;2;3;30;20
-4;3;1;50;30
-5;3;3;20;15

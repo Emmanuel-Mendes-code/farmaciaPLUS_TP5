@@ -1,4 +1,0 @@
-id;unidade_id;unidade_nome;produto_id;produto_nome;lote;data_validade;quantidade_atual;limite_configurado;data_geracao;status;tipo_alerta;criticidade
-1;2;farmacyPLUS Filial Centro;1;Dipirona 500mg;LOTE-FC-01;2026-12-04;0;50;2026-11-29T15:00:11.154957822;ABERTO;VALIDADE_E_ESTOQUE_BAIXO;CRITICA
-2;2;farmacyPLUS Filial Centro;2;Amoxicilina 500mg;LOTE-FC-02;2027-04-28;15;40;2026-11-29T15:00:11.157765615;ABERTO;ESTOQUE_MINIMO;ALTA
-3;3;farmacyPLUS Filial Barra;3;Insulina NPH;LOTE-FB-02;2026-11-27;0;20;2026-11-29T15:00:11.158139573;ABERTO;VALIDADE_E_ESTOQUE_BAIXO;CRITICA
